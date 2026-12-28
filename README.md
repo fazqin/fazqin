@@ -10,7 +10,6 @@ AI/ML Enthusiast and a tech enthusiast! 💻✨
 - 🤝 Looking to collaborate on projects  
 - 💬 Ask me about Data or Python 
 - 🌐 Pronouns: He/him  
-- ⚡ Fun fact: I have a servant (GPT) wkwk  
 
 ###  Languages and Tools:
 <p align="center">
