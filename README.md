@@ -32,8 +32,6 @@ AI/ML Enthusiast and a tech enthusiast! 💻✨
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=instagram&logoColor=white)](https://instagram.com/fazawithai)
 
 
-![snake gif](https://fazqin.github.io/snk/only-svg/github-contribution-grid-snake-dark.svg)
-
 # GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=fazqin&theme=ambient_gradient&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=fazqin&theme=ambient_gradient&hide_border=false)<br/>
